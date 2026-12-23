@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page HTML checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Page HTML checker</h1>
+  <p class="lede">Paste a page’s HTML source (or plain text) and check its title, meta description, word count, h1 and image alt text. Everything runs in your browser.</p>
+
+  <label for="input" class="msg">Page source</label>
+  <textarea id="input" spellcheck="false" placeholder="Paste HTML here. In your browser, use View Page Source, then select all and copy."></textarea>
+  <div class="row">
+    <button class="primary" id="run" type="button">Analyze</button>
+    <button class="ghost" id="sample" type="button">Load an example</button>
+    <button class="ghost" id="clear" type="button">Clear</button>
+  </div>
+
+  <div id="results" hidden></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
